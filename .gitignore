@@ -1,0 +1,31 @@
+# Secrets
+.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Runtime data (uploads, rendered pages, trained models, local SQLite fallback)
+data/uploads/*
+data/pages/*
+data/models/*.joblib
+data/models/*.json
+data/*.db
+!data/uploads/.gitkeep
+!data/pages/.gitkeep
+!data/models/.gitkeep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

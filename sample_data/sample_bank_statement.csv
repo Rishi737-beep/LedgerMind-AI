@@ -1,0 +1,9 @@
+Transaction Date,Narration,Debit,Credit,Reference
+01-12-2026,Office rent payment Hinjewadi,45000,,RENT-DEC
+02-12-2026,NEFT client payment Acme Retail,,150000,NEFT-88231
+05-12-2026,AWS charges,7820,,AWS-DEC
+06-12-2026,Apple India MacBook purchase,185000,,APPLE-2026-77
+09-12-2026,UPI Cafe Peter,1450,,UPI-99182
+12-12-2026,Google Ads payment,16400,,GADS-1212
+15-12-2026,Salary payout batch,185000,,PAYROLL-DEC
+18-12-2026,Interest credited HDFC,,1240,INT-DEC
